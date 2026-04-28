@@ -1,0 +1,6 @@
+# Meson subprojects
+/subprojects/*
+!/subprojects/*.wrap
+
+build/
+builddir/
